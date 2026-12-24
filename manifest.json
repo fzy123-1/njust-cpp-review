@@ -1,0 +1,25 @@
+{
+  "name": "南理工 C++ 期末刷题工作台",
+  "short_name": "C++ 刷题",
+  "description": "南京理工大学《程序设计基础(I) C++》期末复习刷题系统，含 2023–2025 真题与 PPT 共 111 题、离线可用与 AI 助教。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0D0F14",
+  "theme_color": "#0D0F14",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

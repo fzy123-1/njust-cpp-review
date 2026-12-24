@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>智慧树 · 南京理工大学 C++ 期末复习刷题系统</title>
+  <meta name="theme-color" content="#0D0F14" id="zhs-theme-color">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="C++ 刷题">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23151821'/%3E%3Crect x='3' y='3' width='58' height='58' rx='14' fill='none' stroke='%237FA6D6' stroke-width='2' stroke-opacity='0.75'/%3E%3Ctext x='32' y='40' font-family='system-ui,sans-serif' font-size='22' font-weight='700' text-anchor='middle' fill='%23E6EBF2'%3EC%2B%2B%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem('zhs_njust_cpp_v1');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && parsed.themeVersion === 2 && parsed.theme === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        }
+      } catch (e) {
+        // Ignore storage access errors (e.g. restricted file:// context)
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="zhs-bg-canvas" class="zhs-bg-canvas" aria-hidden="true"></canvas>
+  <div id="zhs-app" class="zhs-app">
+    <header id="zhs-topbar" class="zhs-topbar"></header>
+    <main id="zhs-main" class="zhs-main"></main>
+  </div>
+  <div id="zhs-modal-root"></div>
+  <div id="zhs-toast-root" class="zhs-toast-root"></div>
+  <div id="zhs-ai-root"></div>
+
+  <script src="js/data-registry.js"></script>
+  <script src="data/ppt-review.js"></script>
+  <script src="data/exam-2023.js"></script>
+  <script src="data/exam-2024.js"></script>
+  <script src="data/exam-2025.js"></script>
+  <script src="data/cheatsheet.js"></script>
+  <script src="js/highlighter.js"></script>
+  <script src="js/grader.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/delight.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/ai-tutor.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
